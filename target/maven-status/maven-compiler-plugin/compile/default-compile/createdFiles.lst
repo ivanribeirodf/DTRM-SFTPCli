@@ -1,0 +1,8 @@
+DatoferumCli\Application.class
+DatoferumCli\util\ProgressBar.class
+DatoferumCli\config\AppConfig.class
+DatoferumCli\service\SftpService.class
+DatoferumCli\service\FileService.class
+DatoferumCli\util\myProgressMonitor.class
+DatoferumCli\model\SftpConfig.class
+DatoferumCli\test\ConfigTest.class

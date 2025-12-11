@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"DatoferumCli"},{"l":"DatoferumCli.config"},{"l":"DatoferumCli.model"},{"l":"DatoferumCli.service"},{"l":"DatoferumCli.test"},{"l":"DatoferumCli.util"}];updateSearchResults();
